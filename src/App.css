@@ -139,6 +139,14 @@
   padding-left: 18px;
   margin: 0;
 }
+.game-info {
+  color: #e5e7eb;           /* light text */
+  background: #111827;      /* dark card */
+}
+
+.game-info h3 {
+  color: #ffffff;
+}
 
 /* BUTTONS */
 
